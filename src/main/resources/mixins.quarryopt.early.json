@@ -1,0 +1,14 @@
+{
+	"package": "quarryopt.mixin.early",
+	"plugin": "quarryopt.QuarryOptMixinPlugin",
+	"required": false,
+	"refmap": "${mixin_refmap}",
+	"target": "@env(DEFAULT)",
+	"minVersion": "0.8.5",
+	"compatibilityLevel": "JAVA_8",
+	"mixins": [
+		"MixinBlock"
+	],
+	"server": [],
+	"client": []
+}

@@ -1,0 +1,30 @@
+# Gradle
+
+.gradle/
+build/
+out/
+classes/
+
+# Compile-time dependencies
+
+libs/*.jar
+
+# IDE
+
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS
+
+.DS_Store
+Thumbs.db
+
+# Minecraft run directory
+
+run/

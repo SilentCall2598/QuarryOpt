@@ -1,2 +1,10 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Gradle wrapper scripts need their platform's line endings regardless of checkout settings
+/gradlew text eol=lf
+/gradlew.bat text eol=crlf
+
+# License texts are packaged in the mod JAR, so their bytes must not depend on checkout settings
+/LICENSE text eol=lf
+/LICENSES/** text eol=lf
